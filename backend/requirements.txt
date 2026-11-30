@@ -3,6 +3,6 @@ uvicorn[standard]>=0.54.0
 kiteconnect[ws]>=5.2.2
 ccxt>=4.5.93
 cryptography>=50.0.2
-httpx>=0.28.1
+httpx>=0.29.0
 numpy>=2.5.5
 scipy>=1.18.1
